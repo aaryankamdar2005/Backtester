@@ -1,0 +1,4 @@
+C:/Users/DELL/Desktop/Backtester/build/CMakeFiles/csv_to_bin.dir
+C:/Users/DELL/Desktop/Backtester/build/CMakeFiles/backtest_engine.dir
+C:/Users/DELL/Desktop/Backtester/build/CMakeFiles/edit_cache.dir
+C:/Users/DELL/Desktop/Backtester/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,9 @@
+# ninja log v6
+7	3969	8040108024692578	CMakeFiles/csv_to_bin.dir/src/csv_to_bin.cpp.obj	3757acd8f2dbed5
+3973	4753	8040108064366183	csv_to_bin.exe	b8c3562639b19772
+14	10018	8040108024766065	CMakeFiles/backtest_engine.dir/src/main.cpp.obj	362d68406d99a6a
+10022	11192	8040108124856782	backtest_engine.exe	fb71cdbe298ab155
+39	3359	8040124470927976	CMakeFiles/backtest_engine.dir/src/main.cpp.obj	362d68406d99a6a
+3359	4536	8040124504132959	backtest_engine.exe	fb71cdbe298ab155
+25	3176	8040130469177464	CMakeFiles/backtest_engine.dir/src/main.cpp.obj	362d68406d99a6a
+3177	4352	8040130500691876	backtest_engine.exe	fb71cdbe298ab155
